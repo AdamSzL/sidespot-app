@@ -1,12 +1,17 @@
+<h3 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/name-dark.png">
+    <img src="images/name-light.png" width="247" alt="Sidespot">
+  </picture>
+</h3>
+
 <p align="center">
-  <img src="images/icon.png" width="96" alt="">
+  <b>Every rep, seen.</b>
 </p>
 
-<h1 align="center">Sidespot</h1>
-
 <p align="center">
-  <b>Every rep, seen.</b><br>
-  An Android app that watches your workout through the phone's camera, counts your reps out loud and tells you when to go deeper.
+  Watches your workout through the phone's camera,<br>
+  counts your reps out loud and tells you when to go deeper.
 </p>
 
 <p align="center">
@@ -14,10 +19,10 @@
 </p>
 
 <p align="center">
-  <img src="images/squat.png" width="24%" alt="A squat being counted, with a skeleton drawn over the person">
-  <img src="images/setup.png" width="24%" alt="The app asking the person to turn side-on to the phone">
-  <img src="images/summary.png" width="24%" alt="A workout's summary, with the depth of every rep">
-  <img src="images/stats.png" width="24%" alt="The Stats screen, with training days and reps per week">
+  <img src="images/squat.png" width="23%" alt="A squat being counted, with a skeleton drawn over the person">&nbsp;
+  <img src="images/setup.png" width="23%" alt="The app asking the person to turn side-on to the phone">&nbsp;
+  <img src="images/summary.png" width="23%" alt="A workout's summary, with the depth of every rep">&nbsp;
+  <img src="images/stats.png" width="23%" alt="The Stats screen, with training days and reps per week">
 </p>
 
 ## What it does
